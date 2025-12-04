@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>thermal-comfort-mech-1</title>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <img src="https://thermalcomfortmech.com/__static/8aca17a6d535d1a75757c6208bc091d9/logo-10-18-2.png" alt="Thermal Comfort Mechanical Corp Logo" class="h-12 w-auto">
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="text-text-gray hover:text-primary px-3 py-2 text-sm font-medium">Home</a>
+                        <a href="#services" class="text-text-gray hover:text-primary px-3 py-2 text-sm font-medium">Services</a>
+                        <a href="#about" class="text-text-gray hover:text-primary px-3 py-2 text-sm font-medium">About</a>
+                        <a href="#contact" class="text-text-gray hover:text-primary px-3 py-2 text-sm font-medium">Contact</a>
+                        <a href="tel:7185248824" class="bg-accent hover:bg-red-700 text-white px-4 py-2 text-sm font-medium rounded-lg transition duration-300">Call Now</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-text-gray hover:text-primary focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white shadow-lg">
+                <a href="#home" class="text-text-gray hover:text-primary block px-3 py-2 text-base font-medium">Home</a>
+                <a href="#services" class="text-text-gray hover:text-primary block px-3 py-2 text-base font-medium">Services</a>
+                <a href="#about" class="text-text-gray hover:text-primary block px-3 py-2 text-base font-medium">About</a>
+                <a href="#contact" class="text-text-gray hover:text-primary block px-3 py-2 text-base font-medium">Contact</a>
+                <a href="tel:7185248824" class="bg-accent hover:bg-red-700 text-white block px-3 py-2 text-base font-medium rounded-lg mx-3">Call Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-16 bg-gradient-to-br from-primary to-secondary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-8 items-center min-h-screen py-12">
+                <div class="space-y-6">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                        New York City's<br>
+                        <span class="text-yellow-300">First-Choice</span><br>
+                        HVAC Contractors
+                    </h1>
+                    <p class="text-xl md:text-2xl text-blue-100">
+                        Top-Rated Service & Quality Workmanship with over 20 years of experience
+                    </p>
+                    <p class="text-lg text-blue-100">
+                        Expert heating, cooling, and ventilation services for NYC and Staten Island residents and businesses.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="tel:7185248824" class="bg-accent hover:bg-red-700 text-white px-8 py-4 text-lg font-semibold rounded-lg inline-flex items-center justify-center transition duration-300">
+                            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+                            </svg>
+                            Call (718) 524-8824
+                        </a>
+                        <a href="#services" class="bg-transparent border-2 border-white hover:bg-white hover:text-primary text-white px-8 py-4 text-lg font-semibold rounded-lg inline-flex items-center justify-center transition duration-300">
+                            Our Services
+                        </a>
+                    </div>
+                </div>
+                <div class="order-first md:order-last">
+                    <img src="https://v3b.fal.media/files/b/0a84e19e/FP7OT73n3sbtPQAFPTM37.jpg" alt="Professional HVAC technician working on air conditioning system" class="w-full h-auto object-cover rounded-lg shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-text-gray mb-4">Our Expert Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Complete HVAC solutions for all your heating, cooling, and ventilation needs in NYC and Staten Island</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="bg-accent w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M11.49 3.17c-.38-1.56-2.6-1.56-2.98 0a1.532 1.532 0 01-2.286.948c-1.372-.836-2.942.734-2.106 2.106.54.886.061 2.042-.947 2.287-1.561.379-1.561 2.6 0 2.978a1.532 1.532 0 01.947 2.287c-.836 1.372.734 2.942 2.106 2.106a1.532 1.532 0 012.287.947c.379 1.561 2.6 1.561 2.978 0a1.533 1.533 0 012.287-.947c1.372.836 2.942-.734 2.106-2.106a1.533 1.533 0 01.947-2.287c1.561-.379 1.561-2.6 0-2.978a1.532 1.532 0 01-.947-2.287c.836-1.372-.734-2.942-2.106-2.106a1.532 1.532 0 01-2.287-.947zM10 13a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-text-gray mb-4">Service & Repairs</h3>
+                    <p class="text-gray-600 mb-4">Expert HVAC repair professionals ready to restore comfort when systems malfunction. Specializing in air conditioner repair and emergency services.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>• 24/7 Emergency Service</li>
+                        <li>• AC Repair & Troubleshooting</li>
+                        <li>• Heating System Repairs</li>
+                        <li>• Same-Day Service Available</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="bg-primary w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-text-gray mb-4">Maintenance</h3>
+                    <p class="text-gray-600 mb-4">Preventative maintenance programs to ensure longevity of heating, cooling, and ventilation systems. Regular service to keep equipment in top condition.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>• Annual Maintenance Plans</li>
+                        <li>• Filter Replacement</li>
+                        <li>• System Tune-Ups</li>
+                        <li>• Performance Optimization</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="bg-secondary w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-text-gray mb-4">Installation</h3>
+                    <p class="text-gray-600 mb-4">Complete HVAC system design, installation, and replacement services. Custom solutions that fit budget and comfort needs, including heat pump systems.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>• New System Installation</li>
+                        <li>• Heat Pump Systems</li>
+                        <li>• Ductwork Installation</li>
+                        <li>• System Replacement</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="bg-accent w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-text-gray mb-4">Ventilation</h3>
+                    <p class="text-gray-600 mb-4">Air quality and ventilation system services to ensure healthy indoor environments for your home or business.</p>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li>• Air Quality Testing</li>
+                        <li>• Ventilation Design</li>
+                        <li>• Duct Cleaning</li>
+                        <li>• Indoor Air Solutions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-bold text-text-gray mb-6">Why Choose Thermal Comfort Mechanical?</h2>
+                    <p class="text-xl text-gray-600 mb-8">With over two decades of experience serving NYC and Staten Island, we're the trusted choice for all your HVAC needs.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-primary w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-text-gray mb-2">20+ Years of Experience</h3>
+                                <p class="text-gray-600">Proven track record serving the NYC market with reliable, professional HVAC services.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-primary w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-text-gray mb-2">Licensed & Insured</h3>
+                                <p class="text-gray-600">Fully licensed and insured contractors providing peace of mind with every service call.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-primary w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-text-gray mb-2">Emergency Service Available</h3>
+                                <p class="text-gray-600">24/7 emergency HVAC services when you need us most - no comfort compromises.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-primary w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold text-text-gray mb-2">Quality Workmanship Guarantee</h3>
+                                <p class="text-gray-600">Top-rated service with a commitment to excellence in every installation and repair.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-gray-50 to-gray-100 p-8 rounded-2xl">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-bold text-text-gray mb-4">Service Areas</h3>
+                        <p class="text-gray-600">Proudly serving the greater New York City area</p>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-4 text-center">
+                        <div class="bg-white p-4 rounded-lg shadow-md">
+                            <h4 class="font-semibold text-text-gray">Staten Island</h4>
+                            <p class="text-sm text-gray-600">Complete coverage</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-md">
+                            <h4 class="font-semibold text-text-gray">Manhattan</h4>
+                            <p class="text-sm text-gray-600">All boroughs</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-md">
+                            <h4 class="font-semibold text-text-gray">Brooklyn</h4>
+                            <p class="text-sm text-gray-600">Residential & Commercial</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-md">
+                            <h4 class="font-semibold text-text-gray">Queens</h4>
+                            <p class="text-sm text-gray-600">Full service area</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-text-gray mb-4">About Thermal Comfort Mechanical Corp.</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Leading HVAC contractors with over two decades of experience serving New York City and Staten Island</p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-2">
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-bold text-text-gray mb-4">Our Story</h3>
+                        <p class="text-gray-600 mb-4">
+                            For over 20 years, Thermal Comfort Mechanical Corp. has been the trusted name in HVAC services throughout New York City and Staten Island. We've built our reputation on delivering exceptional service, quality workmanship, and reliable solutions for all heating, ventilation, and air conditioning needs.
+                        </p>
+                        <p class="text-gray-600 mb-4">
+                            Our team of expert contractors brings decades of combined experience to every project, whether it's a simple repair, routine maintenance, or complete system installation. We understand the unique challenges of NYC's diverse building types and climate demands.
+                        </p>
+                        <p class="text-gray-600">
+                            As a locally owned and operated business, we're committed to providing personalized service that larger companies simply can't match. When you choose Thermal Comfort Mechanical, you're choosing a partner dedicated to your comfort and satisfaction.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-xl shadow-lg text-center">
+                        <div class="text-4xl font-bold text-primary mb-2">20+</div>
+                        <div class="text-text-gray font-semibold">Years Experience</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg text-center">
+                        <div class="text-4xl font-bold text-primary mb-2">1000+</div>
+                        <div class="text-text-gray font-semibold">Happy Customers</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-lg text-center">
+                        <div class="text-4xl font-bold text-primary mb-2">24/7</div>
+                        <div class="text-text-gray font-semibold">Emergency Service</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-text-gray mb-4">Get In Touch</h2>
+                <p class="text-xl text-gray-600">Ready to experience the comfort you deserve? Contact us today for a free estimate.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-primary w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-text-gray mb-2">Phone</h3>
+                            <p class="text-gray-600 mb-1">Call us for immediate assistance</p>
+                            <a href="tel:7185248824" class="text-primary hover:text-secondary font-semibold text-lg">(718) 524-8824</a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-primary w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-text-gray mb-2">Email</h3>
+                            <p class="text-gray-600 mb-1">Send us a message</p>
+                            <a href="mailto:Service@thermalcomfortmech.com" class="text-primary hover:text-secondary font-semibold">Service@thermalcomfortmech.com</a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-primary w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold text-text-gray mb-2">Address</h3>
+                            <p class="text-gray-600 mb-1">Visit our
+
+  </div>  </div>  </div>  </div>  </div>
+
+</section>
+
+</body>
+</html>
